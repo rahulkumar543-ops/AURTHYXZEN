@@ -17,7 +17,38 @@
   box-sizing: border-box;
   font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
+social-media {
+  text-align: center;
+  padding: 50px 20px;
+  background: #101827;
+  color: white;
+}
 
+.social-media h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-links a {
+  color: white;
+  background: #1769ff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.social-links a:hover {
+  background: #0d4db8;
+}
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 76px;
