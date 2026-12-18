@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURTHYXZEN — Where Ideas Meet Innovation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <a href="#" class="brand">
+      <img src="Futuristic Neon A Emblem (1).png" alt="AURTHYXZEN Logo" class="logo-img" />
+      <span class="logo-text">AURTHYXZEN</span>
+    </a>
+    <nav id="nav-links">
+      <a href="#vision">Vision</a>
+      <a href="#focus">Focus Areas</a>
+      <a href="#founder">Founder</a>
+      <a href="#roadmap">Future Upgrades</a>
+      <a href="#join">Join Us</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">Student Tech &amp; Cybersecurity Collective</div>
+      <h1>Where Ideas Meet <span>Innovation.</span></h1>
+      <p>
+        We don't believe in simply following the future—we believe in building it.
+        AURTHYXZEN brings together curious minds for college projects, hackathons,
+        tech research, and cybersecurity networking.
+      </p>
+      <div class="btn-group">
+        <a href="#focus" class="btn btn-primary">Explore Tracks</a>
+        <a href="#join" class="btn btn-secondary">Join the Squad</a>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section id="vision" class="section reveal">
+      <div class="section-title">
+        <h2>Our Vision</h2>
+        <p>
+          To build a technology-driven student ecosystem where innovation meets execution,
+          creativity meets engineering, and ambitious ideas become impactful realities.
+        </p>
+      </div>
+    </section>
+
+    <!-- Core Focus -->
+    <section id="focus" class="section reveal">
+      <div class="section-title">
+        <h2>What We Build &amp; Explore</h2>
+        <p>Four core tracks designed for hands-on learning and real-world execution.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>College Projects</h3>
+          <p>Turning coursework and bold ideas into practical prototypes, web apps, and working builds.</p>
+        </div>
+        <div class="card">
+          <h3>Hackathons &amp; Sprints</h3>
+          <p>Forming focused squads to solve real problem statements, prototype fast, and compete together.</p>
+        </div>
+        <div class="card">
+          <h3>Tech Research &amp; AI</h3>
+          <p>Exploring emerging technologies, intelligent systems, and modern engineering workflows.</p>
+        </div>
+        <div class="card">
+          <h3>Cybersecurity Networking</h3>
+          <p>Hands-on security fundamentals, CTF-style labs, defense practices, and peer networking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder / Lead Section -->
+    <section id="founder" class="section reveal">
+      <div class="section-title">
+        <h2>Behind AURTHYXZEN</h2>
+        <p>Built by students who love to experiment, learn, and ship real work.</p>
+      </div>
+      <div class="founder-card">
+        <div class="founder-img-wrap">
+          <img src="my dp.jpeg" alt="Rahul Kumar — Founder" class="founder-img" style="width: 200px"/>
+        </div>
+        <div class="founder-info">
+          <span class="role-tag">Founder &amp; Lead</span>
+          <h3>Rahul Kumar</h3>
+          <p>
+            B.Tech CSE (AI/ML) student focused on software development, AI, and cybersecurity.
+            Started AURTHYXZEN to create a space where peers can collaborate on college projects,
+            hackathons, tech research, and security networking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future Upgrades / Roadmap -->
+    <section id="roadmap" class="section reveal">
+      <div class="section-title">
+        <h2>Future Upgrades</h2>
+        <p>What we are building next as AURTHYXZEN grows.</p>
+      </div>
+      <div class="roadmap-list">
+        <div class="roadmap-item active">
+          <span class="phase">Phase 1 • Live Now</span>
+          <h3>Official Launch &amp; Core Tracks</h3>
+          <p>Brand identity, website launch, and forming initial project &amp; hackathon squads.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="phase">Phase 2 • Next</span>
+          <h3>Project Showcase &amp; Member Portal</h3>
+          <p>Live gallery of student projects, GitHub links, and a dedicated member registration form.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="phase">Phase 3 • Upcoming</span>
+          <h3>Cybersecurity Labs &amp; CTF Board</h3>
+          <p>Shared write-ups, learning resources, weekly challenges, and peer leaderboard.</p>
+        </div>
+        <div class="roadmap-item">
+          <span class="phase">Phase 4 • Vision</span>
+          <h3>Hackathon Events &amp; Community Hub</h3>
+          <p>Hosting mini-sprints, tech workshops, and collaborations across colleges.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Us -->
+    <section id="join" class="section reveal">
+      <div class="join-box">
+        <h2>One Vision. One Team. Infinite Possibilities.</h2>
+        <p>
+          Want to collaborate on projects, join our next hackathon team, or learn cybersecurity together?
+          Drop your details below.
+        </p>
+        <form id="join-form" class="join-form">
+          <input type="text" id="member-name" placeholder="Your Name" required />
+          <input type="email" id="member-email" placeholder="College / Personal Email" required />
+          <select id="member-track" required>
+            <option value="">Select Your Interest</option>
+            <option value="College Projects">College Projects</option>
+            <option value="Hackathons">Hackathons &amp; Sprints</option>
+            <option value="AI & Research">Tech Research &amp; AI</option>
+            <option value="Cybersecurity">Cybersecurity Networking</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Request to Join</button>
+        </form>
+        <p id="form-msg" class="form-msg"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 AURTHYXZEN — Built by Students, For Builders.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
